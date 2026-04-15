@@ -10,8 +10,8 @@ class EmbeddingRepository {
 
     private val api = RetrofitClient.geminiApi
 
-    // Apni Gemini API key yahan daalo
-    private val apiKey = "AIzaSyBKaYv5NLUXxNq2xbMCrZ-KWQtFDfbJlck"
+    // Apni Gemini API key yaha
+    private val apiKey = "YOUR_GEMINI_API_KEY"
 
     suspend fun embed(text: String): List<Float> {
         val request = EmbedRequest(
