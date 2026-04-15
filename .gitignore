@@ -1,0 +1,15 @@
+*.iml
+.gradle
+/local.properties
+/.idea
+.DS_Store
+/build
+/captures
+.externalNativeBuild
+.cxx
+*.jks
+*.keystore
+
+# API Keys — kabhi commit mat karo
+# EmbeddingRepository.kt mein apni key daalo
+app/build/
